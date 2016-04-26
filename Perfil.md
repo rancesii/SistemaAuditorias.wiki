@@ -1,16 +1,23 @@
 # Perfil 2016
 
-## 1. Título
+## Título
 
-## 2. Introducción
+## Introducción
 
-## 3. Antecedentes
+## 1. Antecedentes
 
-### 3.1. Antecedentes Generales
+### 1.1. Antecedentes Generales
 
-### 3.2. Antecedentes Específicos
+### 2.2. Antecedentes Específicos
 
-## 4. Identificación del Problema
+## 3. Identificación del Problema
 
-## 5. Descripción del Problema
+## 4. Descripción del Problema
 
+## 5. Justificación
+
+## 6. Alcances y Límites
+
+## 7. Diseño Metodológico
+
+## 8. Referencias Bibliográficas
