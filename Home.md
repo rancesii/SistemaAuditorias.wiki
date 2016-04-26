@@ -1,1 +1,1 @@
-Welcome to the SistemaAuditorias wiki!
+Bienvenido al sistema de auditorias
